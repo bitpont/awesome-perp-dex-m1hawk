@@ -549,16 +549,11 @@
       "underlyingLiquidity": [
         "Hyperliquid",
         "Lighter",
-        "QFEX",
         "Ondo Perps",
-        "Imperial",
-        "PopDEX",
-        "RISEx",
-        "TxFlow",
-        "Arcus"
+        "Multi-DEX"
       ],
-      "builderFee": "0% monthly subscription (venue builder/referral fee where applicable)",
-      "focus": "Non-custodial browser market-making and delta-neutral bot across 10+ perp DEXs with live CPM tracking ($0/mo subscription, trade-only authorization)",
+      "builderFee": "Builder Code",
+      "focus": "Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys",
       "url": "https://sypherscore.com/vesper"
     }
   ]

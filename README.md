@@ -105,7 +105,7 @@ Desktop execution terminals (`MetaScalp`, `Moonbot`, `Insilico`) and copy/pair t
 
 ---
 
-## Trading Terminals, Apps & Wallets (37 Tools)
+## Trading Terminals, Apps & Wallets (38 Tools)
 
 Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex/#terminals) or locally via CLI (`node tools/compare-venues.mjs --terminals --tag "Agent Trading"`).
 
@@ -131,7 +131,6 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Pear Protocol](https://pear.garden)** | `Pro Terminal` | Hyperliquid, GMX, SYMMIO | Simultaneous long/short pair trading and sector basket execution (`+0.06%` fee) |
 | **[Tealstreet](https://tealstreet.io)** | `Pro Terminal` | Hyperliquid, dYdX, CEXs | Customizable hotkey and multi-account futures terminal |
 | **[Bullpen](https://bullpen.fi)** | `Pro Terminal`, `Mobile` | Hyperliquid, On-Chain Spot | Web and mobile terminal combining on-chain spot tokens with Hyperliquid perps |
-| **[Vesper by SypherScore](https://sypherscore.com/vesper)** | `Agent Trading` | Hyperliquid HIP-3, Lighter RH, QFEX, Ondo Perps, Imperial, PopDEX, RISEx, TxFlow | Non-custodial browser market-making and delta-neutral bot with live cost-per-$1M (CPM) tracking and $0/mo subscription |
 | **[Dexly](https://dexly.trade)** | `Pro Terminal` | Hyperliquid | Lightweight web frontend routed to Hyperliquid (`+0.05%` fee) |
 | **[Hyperdash](https://hyperdash.com)** | `Copy Trading`, `Pro Terminal` | Hyperliquid | Tracks profitable Hyperliquid wallets, open positions, and direct copy trading (`+0.05%` fee) |
 | **[Copin.io](https://app.copin.io)** | `Copy Trading`, `Aggregator` | Hyperliquid, GMX, dYdX, Kwenta | Analyzes trader win rates across multiple perp DEXs and mirrors positions automatically |
@@ -145,6 +144,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Almanak](https://almanak.co)** | `Agent Trading` | Hyperliquid, EVM DeFi | Developer framework for running automated Hyperliquid strategies via agent wallets |
 | **[Cod3x](https://cod3x.org)** | `Agent Trading`, `Pro Terminal` | Hyperliquid, Multi-Chain | Low-code terminal for building and running event-triggered automated perp strategies |
 | **[Giza](https://gizatech.xyz)** | `Agent Trading` | Hyperliquid, EVM DeFi | Automated trading agents using scoped session keys (trade-only, no withdrawal rights) |
+| **[Vesper by SypherScore](https://sypherscore.com/vesper)** | `Agent Trading` | Hyperliquid, Lighter, Ondo Perps, Multi-DEX | Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys |
 | **[Rabby Wallet](https://rabby.io)** | `Wallet Perps` | Hyperliquid | Built-in Hyperliquid perps inside Rabby browser/mobile wallet (`+0.04%` extra fee) |
 | **[Phantom](https://phantom.com)** | `Wallet Perps`, `Mobile` | Hyperliquid | Built-in perps tab inside Phantom wallet; largest wallet trader base (`+0.05%` extra fee) |
 | **[MetaMask](https://metamask.io)** | `Wallet Perps`, `Mobile` | Hyperliquid | In-wallet perp trading routed to Hyperliquid (`+0.10%` extra fee per side) |

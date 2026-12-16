@@ -105,7 +105,7 @@
 
 ---
 
-## 交易终端、手机 App 与钱包入口（37 个）
+## 交易终端、手机 App 与钱包入口（38 个）
 
 在[中文网页版](https://m1hawk.github.io/awesome-perp-dex/zh/#terminals)可以按分类一键筛选，本地也可以运行 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`。
 
@@ -144,6 +144,7 @@
 | **[Almanak](https://almanak.co)** | AI 交易 | Hyperliquid、EVM | 偏开发者的自动策略框架，支持用自托管 Agent 钱包跑 Hyperliquid 合约 |
 | **[Cod3x](https://cod3x.org)** | AI 交易、专业终端 | Hyperliquid、多链 | 低代码 AI 策略终端，可按行情事件自动触发开平仓 |
 | **[Giza](https://gizatech.xyz)** | AI 交易 | Hyperliquid、EVM | 通过受限 Session Key 授权自动跑链上策略（只有交易权限、无提币权限） |
+| **[Vesper by SypherScore](https://sypherscore.com/vesper)** | AI 交易 | Hyperliquid、Lighter、Ondo 等 | 浏览器端做市与期现套利工具，通过仅限交易权限的密钥跨多家 DEX 自动挂单 |
 | **[Rabby Wallet](https://rabby.io)** | 钱包内置 | Hyperliquid | Rabby 浏览器/手机钱包内置的合约入口，主流钱包里加价最低（额外收 `0.04%`） |
 | **[Phantom](https://phantom.com)** | 钱包内置、手机端 | Hyperliquid | Phantom 钱包内置合约标签页，目前钱包端活跃人数最多（额外收 `0.05%`） |
 | **[MetaMask](https://metamask.io)** | 钱包内置、手机端 | Hyperliquid | 小狐狸钱包内置合约入口，图省事但额外加价偏高（单边多收 `0.10%`） |

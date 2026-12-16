@@ -105,7 +105,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 
 ---
 
-## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (37개)
+## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (38개)
 
 [한국어 웹 페이지](https://m1hawk.github.io/awesome-perp-dex/ko/#terminals)에서 분류 버튼으로 바로 골라 보거나 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`으로 필터링할 수 있습니다.
 
@@ -144,6 +144,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 | **[Almanak](https://almanak.co)** | AI 자동매매 | Hyperliquid, EVM | 에이전트 지갑으로 Hyperliquid 자동 매매 전략을 돌리는 개발자용 프레임워크 |
 | **[Cod3x](https://cod3x.org)** | AI 자동매매, 프로 터미널 | Hyperliquid, 멀티체인 | 복잡한 서버 없이 조건별 자동 진입·청산 전략을 만드는 로우코드 터미널 |
 | **[Giza](https://gizatech.xyz)** | AI 자동매매 | Hyperliquid, EVM | 출금 권한 없는 세션 키로 자동 매매 전략을 실행하는 AI 에이전트 |
+| **[Vesper by SypherScore](https://sypherscore.com/vesper)** | AI 자동매매 | Hyperliquid, Lighter, Ondo 등 | 출금 권한 없는 거래 전용 키로 Hyperliquid HIP-3·Lighter 등에서 마켓메이킹 및 델타 뉴트럴 봇 실행 |
 | **[Rabby Wallet](https://rabby.io)** | 지갑 내장 | Hyperliquid | Rabby 브라우저·모바일 지갑 내장 선물 탭, 주요 지갑 중 추가 수수료가 낮은 편 (`+0.04%`) |
 | **[Phantom](https://phantom.com)** | 지갑 내장, 모바일 | Hyperliquid | Phantom 지갑 내장 선물 탭, 지갑 중 활성 트레이더 수가 가장 많음 (`+0.05%`) |
 | **[MetaMask](https://metamask.io)** | 지갑 내장, 모바일 | Hyperliquid | 메타마스크 지갑 내장 선물 탭, 간편하지만 편도 `0.10%` 추가 수수료 부과 |
